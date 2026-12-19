@@ -1,0 +1,10 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+$radius: 14px;
+body { @apply bg-ink text-slate-200 antialiased; font-family: Inter, system-ui, sans-serif; }
+.card { @apply bg-panel border border-line transition-colors; border-radius: $radius;
+  &:hover { @apply border-accent/50; } }
+.field { @apply w-full rounded-lg bg-ink border border-line px-3 py-2 outline-none focus:border-accent; }
+.btn { @apply rounded-lg bg-accent text-ink font-medium px-4 py-2 hover:opacity-90 active:scale-95 transition; }
+[cmdk-root] { @apply bg-panel border border-line rounded-xl overflow-hidden; }
+[cmdk-input] { @apply w-full bg-transparent px-4 py-3 outline-none border-b border-line; }
+[cmdk-item] { @apply px-4 py-2 cursor-pointer; &[data-selected='true'] { @apply bg-accent/15; } }
